@@ -1,0 +1,56 @@
+\<!DOCTYPE html>
+
+\<html lang="en"> \<head>     \<meta charset="UTF-8">     \<meta name="viewport" content="width=device-width, initial-scale=1.0">     \<title>Orders | ShopAdmin\</title>     \<link rel="stylesheet" href="css/style.css"> \</head> \<body>
+
+\<div class="dashboard-container">
+
+```
+<aside class="sidebar">
+    <h2>ShopAdmin</h2>
+
+    <nav>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="products.html">Products</a>
+        <a href="orders.html" class="active">Orders</a>
+        <a href="index.html" id="logoutBtn">Logout</a>
+    </nav>
+</aside>
+
+<main class="main-content">
+
+    <header class="topbar">
+        <h2>Orders Management</h2>
+        <span id="welcomeUser"></span>
+    </header>
+
+    <section class="product-table">
+
+        <h2>All Orders</h2>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Order ID</th>
+                    <th>Customer</th>
+                    <th>Product</th>
+                    <th>Amount</th>
+                    <th>Date</th>
+                    <th>Status</th>
+                </tr>
+            </thead>
+
+            <tbody id="orderList"></tbody>
+
+        </table>
+
+    </section>
+
+</main>
+```
+
+\</div>
+
+\<script src="js/orders.js"></script>
+
+\</body>
+\</html>
